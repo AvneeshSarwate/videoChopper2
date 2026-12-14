@@ -1,0 +1,6 @@
+node_modules/
+dist/
+out/
+native/target/
+.DS_Store
+.ffmpeg-stage/
