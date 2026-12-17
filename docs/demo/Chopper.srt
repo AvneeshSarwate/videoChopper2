@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:05,000
+One MIDI phrase cuts between two videos.
+
+2
+00:00:05,000 --> 00:00:09,000
+Here’s the same instrument with motion feedback and MIDI control.
+
+3
+00:00:09,000 --> 00:00:14,000
+Select the MIDI port that matches your controller or Live track.
+
+4
+00:00:14,000 --> 00:00:19,583
+Import an MP4 on C4. The sampler saves a .happack beside the original.
+
+5
+00:00:19,583 --> 00:00:25,583
+Click C4 to play. Select B3 and import a second clip as a ready-made pack.
+
+6
+00:00:25,583 --> 00:00:30,583
+Open Video library to preview the clip assigned to B3.
+
+7
+00:00:30,583 --> 00:00:34,583
+Scrub the preview to find a new starting frame.
+
+8
+00:00:34,583 --> 00:00:38,583
+Fine-tune the playhead. The cue on B3 stays put until you send it.
+
+9
+00:00:38,583 --> 00:00:44,583
+Send the playhead to B3. Tap the key to replay from 14.411 seconds.
+
+10
+00:00:44,583 --> 00:00:50,583
+Click C4 and Shift-click F4, or drag across the keys to select all six.
+
+11
+00:00:50,583 --> 00:00:56,083
+Open the library again. Pick Reef for the selected keys.
+
+12
+00:00:56,083 --> 00:01:01,583
+Move the playhead to the first frame you want and choose Set In.
+
+13
+00:01:01,583 --> 00:01:06,583
+Move forward and choose Set Out. The highlighted span is your source.
+
+14
+00:01:06,583 --> 00:01:12,583
+Map the range. C4 gets the first frame, F4 the last, with equal steps between.
+
+15
+00:01:12,583 --> 00:01:16,583
+Undo restores the previous mapping in one step.
+
+16
+00:01:16,583 --> 00:01:20,583
+Redo restores the whole range.
+
+17
+00:01:20,583 --> 00:01:26,583
+Ableton Live sends notes 59, 62, 59, 61 over IAC Bus 1.
+
+18
+00:01:26,583 --> 00:01:31,000
+Watch B3 return to the dancer between the two underwater cues.
+
+19
+00:01:31,000 --> 00:01:36,000
+Mirror flips the output. Drag horizontally on a value to adjust it.
+
+20
+00:01:36,000 --> 00:01:41,000
+Double-click a value to type it in. Here, Zoom goes to 1.32×.
+
+21
+00:01:41,000 --> 00:01:46,000
+Slow playback to 0.55×, shift the hue and raise the contrast.
+
+22
+00:01:46,000 --> 00:01:52,000
+Enable motion feedback to carry traces of one cut into the next.
+
+23
+00:01:52,000 --> 00:01:58,000
+Choose Reef as Input B. It plays alongside the notes on Input A.
+
+24
+00:01:58,000 --> 00:02:04,000
+Input mix blends the two sources. Threshold sets how much motion registers.
+
+25
+00:02:04,000 --> 00:02:10,000
+Motion gain sets the response. Trail decay controls how long it lingers.
+
+26
+00:02:10,000 --> 00:02:15,000
+RGB split separates the color channels along the moving edges.
+
+27
+00:02:15,000 --> 00:02:21,000
+Adjust Bleed and Invert, then push Wobble from 0.15 to 0.94.
+
+28
+00:02:21,000 --> 00:02:27,000
+Use camera replaces Input B. This demo uses a prerecorded virtual camera.
+
+29
+00:02:27,000 --> 00:02:32,000
+Choose a device in the Camera menu. MIDI still triggers Input A.
+
+30
+00:02:32,000 --> 00:02:36,000
+Stop camera returns Input B to Reef.
+
+31
+00:02:36,000 --> 00:02:41,000
+Save stores the cues, effects and paths to the converted clips in Tides.vsampler.
+
+32
+00:02:41,000 --> 00:02:44,708
+New clears the current set.
+
+33
+00:02:44,708 --> 00:02:50,708
+Open Tides to recall the set. Keep the .happack files with the project.
+
+34
+00:02:50,708 --> 00:02:55,708
+Switch MIDI inputs for a run across all seven keys with controller data.
+
+35
+00:02:55,708 --> 00:03:01,708
+With feedback on, CC 0 sweeps Input mix and CC 9 shifts Hue.
+
+36
+00:03:01,708 --> 00:03:07,708
+CC 11 moves Wobble while the notes keep changing.
+
+37
+00:03:07,708 --> 00:03:10,708
+Choose Fullscreen for the performance output.
